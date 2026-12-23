@@ -16,6 +16,6 @@
 
 <sub>
 Window: 2026-12-22 ~02:10 UTC → 2026-12-23 ~02:10 UTC · Sources: per-product sitemaps of <a href="https://docs.citrix.com/sitemap.xml">docs.citrix.com</a>, <a href="https://docs.netscaler.com/sitemap.xml">docs.netscaler.com</a> and <a href="https://docs.xenserver.com/sitemap.xml">docs.xenserver.com</a> (42,407 pages; 4,163 with lastmod 2026-12-22), plus the changed What's New, release-note and document-history pages, the What's New pages in the product catalog and the per-platform Workspace app pages.<br>
-Republished without new dated entries: Citrix DaaS (newest entry Dec 15), Citrix Virtual Apps and Desktops (2603, 2402/2507/2607 LTSR), Citrix SecurAccess ZTNA service and hybrid (newest entry Dec 16), Unicon eLux Scout (UniconOS 2611.2 reported 2026-12-22), NetScaler Gateway and BLX, XenServer 9 Normal channel (newest entry Dec 16), WLB, Conversion Manager and SDK 26.22.0.<br>
+Republished without new dated entries: Citrix DaaS (newest entry Dec 15), Citrix Virtual Apps and Desktops (2603, 2402/2507/2607 LTSR), Citrix SecurAccess ZTNA service (newest entry Dec 16) and hybrid (newest entry Oct 27), Unicon eLux Scout (UniconOS 2611.2 reported 2026-12-22), NetScaler Gateway and BLX, XenServer 9 Normal channel (newest entry Dec 16), WLB, Conversion Manager and SDK 26.22.0.<br>
 <a href="https://docs.citrix.com/us/en/citrix-workspace-app-for-windows/2701/whats-new.html">Citrix Workspace app for Windows 2701</a> (Dec 15) was also republished on Dec 22. Its entries are undated, so small additions to that page can't be ruled out.
 </sub>
